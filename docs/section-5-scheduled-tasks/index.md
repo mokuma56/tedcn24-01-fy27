@@ -11,8 +11,9 @@ A scheduled task runs a request for you at set times, for example a health check
 
 ---
 
-Select the **clock** icon. The page shows **My scheduled tasks** and a **Templates** tab with ready-made tasks.
-The **Routines enabled** badge means this tenant is set up to run tasks on its own.
+Select the **clock** icon. The page shows **My scheduled tasks** and a **Templates** tab (1) with ready-made tasks.
+The **Routines enabled** badge (2) means this tenant is set up to run tasks on its own. You start a new task
+with **+ New scheduled task** (3).
 
 
 ![](../screenshots/l2-scheduled-list.png)
@@ -28,17 +29,20 @@ The **Routines enabled** badge means this tenant is set up to run tasks on its o
 
 Select **+ New scheduled task**:
 
-1. Enter a **Task name** and the **Instructions** (the request Canvas runs each time).
-2. Under **Schedule and preferences**, set **Repeat**, **Time**, and the time zone.
-3. Leave **Run every time in the same thread** ticked to keep every run in one thread. Each run refreshes the
+1. Enter a **Task name**.
+2. Enter the **Instructions**: the request Canvas runs each time.
+3. Under **Schedule and preferences**, set **Repeat**, **Time**, and the time zone.
+4. Leave **Run every time in the same thread** ticked to keep every run in one thread. Each run refreshes the
    results, and earlier copies are kept for 30 days.
 
 
 ![](../screenshots/l2-scheduled-form.png)
 
-4. Optionally choose **Agents**, **Skills**, and **Connected APIs** for the task, for example the access-point
-   health skill from Section 2. Skills can be filtered by **My workspace**, **Tenant workspace**, or **Cisco**.
-5. Select **Create task**.
+- **(5)** Optionally choose **Agents**, **Skills**, and **Connected APIs** for the task, for example the
+  access-point health skill from Section 2.
+- **(6)** Filter skills by **My workspace**, **Tenant workspace**, or **Cisco**.
+
+When you are done, select **Create task** at the top right.
 
 
 ![](../screenshots/l2-scheduled-skills.png)

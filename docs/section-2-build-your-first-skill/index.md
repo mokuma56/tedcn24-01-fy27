@@ -26,7 +26,7 @@ Canvas opens a new thread and shows its plan. It typically:
 3. Drafts the skill in the sandbox.
 4. Asks to save the skill on this board.
 
-Notice **Sandbox Connected**, **Canvas**, **Files**, and **Share** at the top right of the thread.
+**Sandbox Connected**, **Canvas**, **Files**, and **Share** (5) appear at the top right of the thread.
 
 
 ![](../screenshots/l2-thread-plan.png)
@@ -40,7 +40,7 @@ Notice **Sandbox Connected**, **Canvas**, **Files**, and **Share** at the top ri
 
 
 
-Canvas asks **Save this skill on this board?** Select **Confirm**, then **Submit**.
+Canvas asks **Save this skill on this board?** Select **Confirm** (1), then **Submit** (2).
 
 
 ![](../screenshots/l2-save-approval.png)
@@ -62,9 +62,10 @@ yet, so other threads cannot use it.
 
 
 
-Select the **Artifacts** tab. Open **SKILL.md** and read it: it says when to use the skill and the steps to follow.
+Select the **Artifacts** tab (1). Open **SKILL.md** (2) and read it: it says when to use the skill and the
+steps to follow.
 
-The skill lives in the board's file system at `.canvas/skills/<skill-name>/SKILL.md`. This is the expertise
+The skill lives in the board's file system at `.canvas/skills/<skill-name>/SKILL.md` (3). This is the expertise
 Canvas will reuse every time the skill runs.
 
 
@@ -80,8 +81,8 @@ To use the skill in every thread, save it to your personal workspace. In the sam
 Save this skill to my personal workspace.
 ```
 
-Canvas shows what it will change: the item, the change (**create**), where it comes from (**sandbox**), and where
-it goes (**user**). Reply **confirm** within 5 minutes.
+Canvas shows what it will change (1): the item, the change (**create**), where it comes from (**sandbox**), and
+where it goes (**user**). Reply **confirm** (2) within 5 minutes.
 
 
 ![](../screenshots/l2-save-personal-approval.png)
@@ -96,7 +97,7 @@ organization: that is a separate step with its own approval (see Section 3).
 
 
 
-Select **Files** at the top right of the thread. Expand **Skills**: your new skill is listed with a **User**
+Select **Files** (1) at the top right of the thread. Expand **Skills** (2): your new skill is listed with a **User**
 badge, which means only you can use it.
 
 

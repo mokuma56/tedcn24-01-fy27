@@ -13,10 +13,11 @@ An integration lets Canvas work with a system it does not know yet, for example 
 
 Select the **link** icon on the left edge. The list shows every integration available to you:
 
-- **Type** — **Cisco** for the ones Cisco provides, **Custom** for the ones a customer adds.
-- **Status** — **Catalog ready** means Canvas has read the API and can use it.
-- **Your credential** — whether your own key is saved. Keys are private to each person.
-- **Enabled for me** — turn an integration on or off for your own threads.
+1. **Type** — **Cisco** for the ones Cisco provides, **Custom** for the ones a customer adds.
+2. **Status** — **Catalog ready** means Canvas has read the API and can use it.
+3. **Your credential** — whether your own key is saved. Keys are private to each person.
+4. **Enabled for me** — turn an integration on or off for your own threads.
+5. A custom integration that is ready shows **Catalog ready** and **Saved**.
 
 
 ![](../screenshots/l2-integrations-list.png)
@@ -30,9 +31,9 @@ Select the **link** icon on the left edge. The list shows every integration avai
 
 
 
-Select **+ Create integration**. The wizard has four steps:
+Select **+ Create integration** (6). The wizard has four steps:
 
-1. **OpenAPI files** — upload the system's API description (JSON, YAML, or YML).
+1. **OpenAPI files** — select **Choose files** and upload the system's API description (JSON, YAML, or YML).
 2. **Review API** — check the operations Canvas found.
 3. **Configure** — set how Canvas connects and add the key.
 4. **Review & create** — nothing is created until you select **Create integration**.

@@ -8,22 +8,22 @@ Files is the workspace behind every thread. In this section you will learn what 
 
 Open **Files** and look at each part of the workspace:
 
-- **Skills** — reusable, step-by-step methods. Each skill is a folder with a **SKILL.md** file. Canvas reads a
+1. **Skills** — reusable, step-by-step methods. Each skill is a folder with a **SKILL.md** file. Canvas reads a
   skill before it follows it. A skill can live on a board (one thread), in your personal workspace (**User**
   badge), or, with permission, in the tenant workspace (**Tenant** badge) for everyone.
-- **Agents** — saved role definitions, each an **AGENT.md** file, for example "branch troubleshooter". An agent
+2. **Agents** — saved role definitions, each an **AGENT.md** file, for example "branch troubleshooter". An agent
   adds instructions for a role or task. It cannot change Canvas's tools, model, or permissions.
-- **API specifications** — a read-only catalog of the products you are entitled to, one folder per product
+3. **API specifications** — a read-only catalog of the products you are entitled to, one folder per product
   (for example Meraki, Catalyst Center, Intersight, Firewall Manager). Canvas manages these files and refreshes
   them each session. This is how Canvas knows which API operations exist before it writes any code.
-- **Shared files** — files you keep for reuse. **User** files are private to you. **Tenant** files are shared
+4. **Shared files** — files you keep for reuse. **User** files are private to you. **Tenant** files are shared
   across the organization, and saving there needs permission. Shared files are copied into a thread only when
   Canvas loads them.
-- **My instructions** — your personal preferences in a file called **USER_INSTRUCTIONS.md**, for example
+5. **My instructions** — your personal preferences in a file called **USER_INSTRUCTIONS.md**, for example
   "keep answers short", "always show results in a table", or "use Central time". Canvas reads them in every
   thread, so they shape its style and defaults. They apply only to you, cannot be shared with the tenant, and
   change only through an update you approve.
-- **Canvas instructions** — platform guidance set by Cisco. You cannot change it, and your own files and
+6. **Canvas instructions** — platform guidance set by Cisco. You cannot change it, and your own files and
   instructions cannot give Canvas extra access. It may not appear in every environment.
 
 
@@ -47,16 +47,18 @@ Explain each part of my Files workspace and how the sandbox uses it.
 
 
 
-Expand **API specifications** and open a product folder. Each one holds:
+Expand **API specifications** (1) and open a product folder (2). Each one holds (3):
 
 - **<product>.openapi.yaml** — the product's API description.
 - **catalog.json** and **indexes/** — a searchable catalog of the operations.
 - **INDEX.md** — a readable index of the API operations.
 
-These files are marked **Managed · Read only**: Canvas keeps them current for you.
-
 
 ![](../screenshots/l2-api-specs.png)
+
+Open **INDEX.md** (1). The file is marked **Managed · Read only** (2): Canvas keeps it current for you. The
+**Integration ID** (3) links the index to the integration Canvas calls.
+
 
 ![](../screenshots/l2-api-index.png)
 
@@ -64,7 +66,7 @@ These files are marked **Managed · Read only**: Canvas keeps them current for y
 
 
 
-Open **My instructions**. **USER_INSTRUCTIONS.md** starts empty. Select the **pencil** icon to add your
+Open **My instructions** (1). **USER_INSTRUCTIONS.md** starts empty. Select the **pencil** icon (2) to add your
 preferences, or ask Canvas to update them for you and approve the change.
 
 
@@ -86,12 +88,12 @@ preferences, or ask Canvas to update them for you and approve the change.
 
 In **Files → Skills**, select **⋮** next to a skill. The menu offers:
 
-- **Sync update** — pull in a newer version of the skill (shown as **Update available**).
-- **Download** — save a copy of the skill folder.
-- **Promote…** — move or copy the skill to another workspace. Each promotion needs its own approval.
-- **Promote to tenant** — share the skill with the whole organization. Only a **tenant publisher** (a person
+1. **Sync update** — pull in a newer version of the skill (shown as **Update available**).
+2. **Download** — save a copy of the skill folder.
+3. **Promote…** — move or copy the skill to another workspace. Each promotion needs its own approval.
+4. **Promote to tenant** — share the skill with the whole organization. Only a **tenant publisher** (a person
   allowed to share with everyone) can use it, and it needs its own approval. For your lab account it is greyed out.
-- **Delete** — remove the skill.
+5. **Delete** — remove the skill.
 
 Once promoted, the skill shows a **Tenant** badge and everyone in the organization can use it.
 

@@ -70,16 +70,25 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Home: index.md
-  - Introduction: introduction/index.md
-  - "Section 1: Explore the LAB and Cloud Control Capabilities": section-1-explore-the-lab-and-cloud-control-capabilities/index.md
-  - "Section 2: Experience the Agentic AI Canvas": section-2-experience-the-agentic-ai-canvas/index.md
-  - Value Realization: value-realization/index.md
-  - "Section 3: Identity": section-3-identity/index.md
-  - "Section 4: Splunk Secure Networking App": section-4-splunk-secure-networking-app/index.md
-  - "Section 5: Studio": section-5-studio/index.md
-  - "Section 6: Cloud Control and Cisco IQ": section-6-cloud-control-and-cisco-iq/index.md
-  - AI Canvas Prompt Library: ai-canvas-prompt-library/index.md
+  - "SRF - Lab 1: Cloud Control Value Realization":
+    - "Introduction": introduction/index.md
+    - "Section 1: Explore the LAB and Cloud Control Capabilities": section-1-explore-the-lab-and-cloud-control-capabilities/index.md
+    - "Section 2: Experience the Agentic AI Canvas": section-2-experience-the-agentic-ai-canvas/index.md
+    - "Value Realization": value-realization/index.md
+    - "Section 3: Identity": section-3-identity/index.md
+    - "Section 4: Splunk Secure Networking App": section-4-splunk-secure-networking-app/index.md
+    - "Section 5: Studio": section-5-studio/index.md
+    - "Section 6: Cloud Control and Cisco IQ": section-6-cloud-control-and-cisco-iq/index.md
+    - "Conclusion": conclusion/index.md
+  - "SRF - Lab 2: Discover What's New in AI Canvas":
+    - "Lab 2 Overview": lab-2-overview/index.md
+    - "Section 1: The New AI Canvas Architecture": section-1-the-new-ai-canvas-architecture/index.md
+    - "Section 2: Build Your First Skill": section-2-build-your-first-skill/index.md
+    - "Section 3: Explore Files and Share Skills": section-3-explore-files-and-share-skills/index.md
+    - "Section 4: Integrations: Connect Any OpenAPI": section-4-integrations-connect-any-openapi/index.md
+    - "Section 5: Scheduled Tasks": section-5-scheduled-tasks/index.md
+    - "Section 6: Build a Skill from the Lab Challenges": section-6-build-a-skill-from-the-lab-challenges/index.md
+  - "AI Canvas Prompt Library": ai-canvas-prompt-library/index.md
   - "Appendix B: Scenarios": appendix-b-scenarios/index.md
   - "Appendix C: Investigation Guide": appendix-c-investigation-guide/index.md
-  - Conclusion: conclusion/index.md
 

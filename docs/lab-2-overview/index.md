@@ -17,16 +17,17 @@ a **sandbox** with its own file system. On top of that foundation, Canvas adds f
 1. **The New AI Canvas Architecture** — start a thread, explore the unified view, and see why a sandbox with
    files, skills, context, and memory gives more consistent answers.
 2. **Build Your First Skill** *(hands-on)* — ask Canvas to build an access-point health skill, approve it, and
-   save it to your workspace.
+   save it on the board.
 3. **Explore Files and Share Skills** *(read and observe for sharing)* — learn what every part of the Files
-   workspace does and how a skill is shared with the whole organization.
+   workspace does and how a skill moves from a board to your personal workspace to the whole organization.
 4. **Integrations: Connect Any OpenAPI** *(read and observe)* — see how customers connect their own systems quickly.
 5. **Scheduled Tasks** *(read and observe)* — see how a skill can run every morning without anyone asking.
 6. **Build a Skill from the Lab Challenges** *(hands-on)* — turn the Appendix B investigation method into a
    reusable branch troubleshooting skill and run it against a scenario.
 
-Your lab account can build and save skills. Sharing, integrations, and scheduling need extra rights, so those
-sections walk you through them with screenshots instead.
+Your lab account can build skills and save them on the board (the thread you are in). Saving a skill to your
+personal workspace or the tenant is turned off by the dCloud environment's controls. Integrations and scheduling
+need extra rights. Those parts walk you through with screenshots instead.
 
 
 ---

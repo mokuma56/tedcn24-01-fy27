@@ -1,6 +1,6 @@
 # Section 3: Explore Files and Share Skills
 
-Files is the workspace behind every thread. In this section you will learn what each part of it does, then see how a skill is shared with the whole organization.
+Files is the workspace behind every thread. In this section you will learn what each part of it does, then see how a skill is promoted from a board to the whole organization.
 
 ## Step 1: What Is in Files
 
@@ -90,12 +90,24 @@ In **Files → Skills**, select **⋮** next to a skill. The menu offers:
 
 1. **Sync update** — pull in a newer version of the skill (shown as **Update available**).
 2. **Download** — save a copy of the skill folder.
-3. **Promote…** — move or copy the skill to another workspace. Each promotion needs its own approval.
+3. **Promote…** — move or copy the skill up a level, for example from a board to your personal workspace. Each
+  promotion needs its own approval.
 4. **Promote to tenant** — share the skill with the whole organization. Only a **tenant publisher** (a person
-  allowed to share with everyone) can use it, and it needs its own approval. For your lab account it is greyed out.
+  allowed to share with everyone) can use it, and it needs its own approval.
 5. **Delete** — remove the skill.
 
 Once promoted, the skill shows a **Tenant** badge and everyone in the organization can use it.
+
+A skill is promoted one level at a time:
+
+
+| Level | Marked | Who can use it | Where it works | In this dCloud lab |
+|---|---|---|---|---|
+| **Board** | **Board** | You, in this thread | Only the thread that created it | **Yes** |
+| **Personal workspace** | **User** | Only you | Every thread you start | No |
+| **Tenant** | **Tenant** | Everyone in the organization | Every thread, for every user | No (tenant publishers only) |
+
+Each move up a level needs its own approval: board to personal workspace, then personal workspace to tenant.
 
 
 ![](../screenshots/l2-promote-menu.png)
@@ -104,6 +116,9 @@ Once promoted, the skill shows a **Tenant** badge and everyone in the organizati
 
 !!! warning "Your view may differ"
     This screenshot comes from a different environment. The items listed in your environment will be different, and some lists may be empty.
+
+!!! warning "dCloud lab limit"
+    In this dCloud lab, you can save a skill only **on the board** (the thread you are in). Saving to your personal workspace or to the tenant is turned off by the **dCloud environment's controls**. It is not an AI Canvas limit. In a customer's own organization, users can save skills to their personal workspace, and tenant publishers can share them with everyone.
 
 ## Step 5: Why This Matters
 

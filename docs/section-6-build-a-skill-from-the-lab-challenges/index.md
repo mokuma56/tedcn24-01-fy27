@@ -45,25 +45,14 @@ the answer to any one scenario.
 !!! tip "Tip"
     Keep the skill generic. A skill that names a specific fault only works once; a skill that encodes the **method** works on every branch.
 
-## Step 3: Save the Skill to Your Workspace
+## Step 3: Run the Skill Against a Scenario
 
 
 
-In the same thread, enter:
+!!! warning "dCloud lab limit"
+    In this dCloud lab, you can save a skill only **on the board** (the thread you are in). Saving to your personal workspace or to the tenant is turned off by the **dCloud environment's controls**. It is not an AI Canvas limit. In a customer's own organization, users can save skills to their personal workspace, and tenant publishers can share them with everyone.
 
-```
-Save this skill to my personal workspace.
-```
-
-Reply **confirm** within 5 minutes. Then open **Files → Skills** and check that **branch-rca** is listed with a
-**User** badge.
-
-
-## Step 4: Run the Skill Against a Scenario
-
-
-
-Start a **new thread** and enter:
+Your skill is on this board, so stay **in the same thread** and enter:
 
 ```
 Use my branch-rca skill to investigate the Buenos Aires site.
@@ -77,17 +66,17 @@ Count the fault conditions the skill finds. The scenario brief says how many the
 !!! info "Note"
     Actual responses will vary due to the nature of the Live Lab environment and Agentic Systems
 
-## Step 5: Compare and Improve
+## Step 4: Compare and Improve
 
 
 
 Compare the result with [Appendix C: Investigation Guide](../appendix-c-investigation-guide/){ target=_blank }.
 
 If the skill missed a fault, ask Canvas to improve the method (for example, "also check spanning tree and MTU
-on the access layer"), save the skill again, and run it against **Mexico City** in a new thread.
+on the access layer"), save the skill on the board again, and run it against **Mexico City** in the same thread.
 
 
 ---
 
 !!! abstract "Congratulations"
-    You captured a troubleshooting method as a reusable skill. With **Promote to tenant** and a **scheduled task**, the same skill could serve the whole team and run on its own. This concludes Lab 2.
+    You captured a troubleshooting method as a reusable skill. With **promotion** to the tenant and a **scheduled task**, the same skill could serve the whole team and run on its own. This concludes Lab 2.
